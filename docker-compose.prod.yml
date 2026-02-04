@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      - NODE_ENV=production
+      - FOOTBALL_API_KEY=0536b8f393d2454cba89a5df325d263f
+    # В production фронтенд собран и лежит в backend/public
+    # Бекенд отдает статику из этой папки
+
+  # Отдельный сервис для фронтенда в production не нужен,
+  # т.к. статика отдается бекендом

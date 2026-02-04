@@ -1,0 +1,437 @@
+.home-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Герой-секция */
+.hero-section {
+  background: linear-gradient(135deg, #1a365d 0%, #2d3748 100%);
+  color: white;
+  border-radius: 20px;
+  padding: 4rem 3rem;
+  margin-bottom: 3rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  opacity: 0.1;
+  animation: float 20s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.hero-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+  color: #ffffff; /* Яркий белый цвет для лучшей читаемости */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* Добавляем тень для контраста */
+}
+
+.season-highlight {
+  color: #63b3ed;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 0 15px;
+  border-radius: 10px;
+  margin-left: 10px;
+  font-weight: bold;
+  text-shadow: none;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #e2e8f0; /* Более светлый цвет для подзаголовка */
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  z-index: 1;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+.btn {
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary {
+  background: #4299e1;
+  color: white;
+  border: 2px solid #4299e1;
+}
+
+.btn-primary:hover {
+  background: #3182ce;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(66, 153, 225, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #63b3ed;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #cbd5e0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Секция чемпионатов */
+.leagues-section {
+  margin-bottom: 4rem;
+}
+
+.leagues-section h2 {
+  text-align: center;
+  color: #2d3748;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-description {
+  text-align: center;
+  color: #718096;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.leagues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.league-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  border: 2px solid #e2e8f0;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+.league-card:hover {
+  border-color: #4299e1;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(66, 153, 225, 0.15);
+}
+
+.league-header {
+  margin-bottom: 1.5rem;
+}
+
+.league-header h3 {
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.league-country {
+  color: #718096;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.league-stats {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.league-stat {
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #4299e1;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #a0aec0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.league-action {
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid #edf2f7;
+}
+
+.action-text {
+  color: #4299e1;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.league-card:hover .action-text {
+  color: #3182ce;
+  transform: translateX(5px);
+}
+
+/* Секция бомбардиров */
+.scorers-section {
+  background: #f7fafc;
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-bottom: 4rem;
+}
+
+.scorers-section h2 {
+  text-align: center;
+  color: #2d3748;
+  margin-bottom: 2rem;
+}
+
+.scorers-table {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+.scorers-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.scorers-table th {
+  background: #edf2f7;
+  color: #4a5568;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.scorers-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.scorers-table tr:hover {
+  background: white;
+}
+
+.rank {
+  font-weight: 700;
+  color: #4299e1;
+  width: 50px;
+}
+
+.player {
+  font-weight: 600;
+}
+
+.team {
+  color: #718096;
+}
+
+.goals, .assists, .total {
+  text-align: center;
+  font-weight: 600;
+}
+
+.goals {
+  color: #38a169;
+}
+
+.assists {
+  color: #d69e2e;
+}
+
+.total {
+  color: #2d3748;
+  font-size: 1.1rem;
+}
+
+.note {
+  text-align: center;
+  color: #a0aec0;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* CTA секция */
+.cta-section {
+  background: linear-gradient(135deg, #38a169 0%, #2f855a 100%);
+  color: white;
+  border-radius: 20px;
+  padding: 3rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.cta-content h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.cta-content p {
+  color: #c6f6d5;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  font-size: 1.1rem;
+}
+
+.cta-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 0 auto 1rem;
+}
+
+.email-input {
+  flex: 1;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.subscribe-btn {
+  background: white;
+  color: #38a169;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.subscribe-btn:hover {
+  background: #f7fafc;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.2);
+}
+
+.privacy-note {
+  font-size: 0.8rem;
+  color: #9ae6b4;
+  margin-top: 1rem;
+}
+
+/* Футер */
+.api-footer {
+  text-align: center;
+  padding: 2rem 0;
+  color: #718096;
+  border-top: 1px solid #e2e8f0;
+}
+
+.api-footer a {
+  color: #4299e1;
+  text-decoration: none;
+}
+
+.api-footer a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .home-container {
+    padding: 1rem;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .hero-stats {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .leagues-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .cta-form {
+    flex-direction: column;
+  }
+  
+  .email-input, .subscribe-btn {
+    width: 100%;
+  }
+}

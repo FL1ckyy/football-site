@@ -1,0 +1,393 @@
+.standings-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.standings-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.standings-header h1 {
+  color: #1a365d;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.season-info {
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+.competition-selector {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.comp-btn {
+  background: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.comp-btn:hover {
+  border-color: #4299e1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(66, 153, 225, 0.15);
+}
+
+.comp-btn.active {
+  background: #ebf8ff;
+  border-color: #4299e1;
+  box-shadow: 0 4px 12px rgba(66, 153, 225, 0.2);
+}
+
+.comp-name {
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.25rem;
+}
+
+.comp-country {
+  font-size: 0.9rem;
+  color: #718096;
+}
+
+.loading-container {
+  text-align: center;
+  padding: 3rem;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #e2e8f0;
+  border-top: 4px solid #4299e1;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error-message {
+  background: #fed7d7;
+  color: #c53030;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.standings-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-top: 2rem;
+}
+
+.table-header {
+  background: linear-gradient(135deg, #1a365d 0%, #2d3748 100%);
+  color: white;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.table-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.league-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.league-logo {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.table-container {
+  overflow-x: auto;
+  padding: 1rem;
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.standings-table th {
+  background: #f7fafc;
+  color: #4a5568;
+  font-weight: 600;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.standings-table td {
+  padding: 0.75rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.standings-table tr:hover {
+  background: #f7fafc;
+}
+
+.position-col { width: 60px; }
+.team-col { width: 250px; text-align: left; }
+.stats-col { width: 50px; }
+.points-col { width: 80px; }
+.form-col { width: 120px; }
+
+.position-cell {
+  text-align: center;
+}
+
+.position-badge {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  border-radius: 50%;
+  background: #edf2f7;
+  color: #4a5568;
+  font-weight: 600;
+}
+
+.team-cell {
+  text-align: left;
+}
+
+.team-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.team-crest {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.team-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.team-name {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.team-tla {
+  font-size: 0.8rem;
+  color: #718096;
+}
+
+.goals-cell {
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+}
+
+.goals-scored {
+  color: #38a169;
+}
+
+.goals-conceded {
+  color: #e53e3e;
+}
+
+.gd-cell {
+  font-weight: 600;
+}
+
+.gd-cell.positive {
+  color: #38a169;
+}
+
+.gd-cell.negative {
+  color: #e53e3e;
+}
+
+.points-cell {
+  font-size: 1.1rem;
+}
+
+.points-cell strong {
+  color: #2d3748;
+}
+
+.form-cell {
+  text-align: center;
+}
+
+.form-icons {
+  display: flex;
+  gap: 2px;
+  justify-content: center;
+}
+
+.form-icon {
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.form-icon.w {
+  background: #38a169;
+  color: white;
+}
+
+.form-icon.d {
+  background: #d69e2e;
+  color: white;
+}
+
+.form-icon.l {
+  background: #e53e3e;
+  color: white;
+}
+
+.no-form {
+  color: #a0aec0;
+  font-style: italic;
+}
+
+/* Цвета для позиций */
+tr.champions-league {
+  background: rgba(56, 161, 105, 0.08) !important;
+  border-left: 4px solid #38a169;
+}
+
+tr.europa-league {
+  background: rgba(66, 153, 225, 0.08) !important;
+  border-left: 4px solid #4299e1;
+}
+
+tr.relegation {
+  background: rgba(229, 62, 62, 0.08) !important;
+  border-left: 4px solid #e53e3e;
+}
+
+.table-legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+  background: #f7fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #4a5568;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.legend-color.champions-league {
+  background: #38a169;
+}
+
+.legend-color.europa-league {
+  background: #4299e1;
+}
+
+.legend-color.relegation {
+  background: #e53e3e;
+}
+
+.table-footer {
+  padding: 1rem 2rem;
+  background: #f7fafc;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #718096;
+}
+
+.data-source a {
+  color: #4299e1;
+  text-decoration: none;
+}
+
+.data-source a:hover {
+  text-decoration: underline;
+}
+
+.last-updated {
+  font-style: italic;
+}
+
+.no-data {
+  text-align: center;
+  padding: 3rem;
+  background: #f7fafc;
+  border-radius: 12px;
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .standings-container {
+    padding: 1rem;
+  }
+  
+  .standings-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .competition-selector {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  
+  .table-header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  
+  .table-footer {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+}
