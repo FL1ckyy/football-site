@@ -5,8 +5,9 @@ const fetch = require('node-fetch');
 const app = express();
 const PORT = 5000;
 
-// ВАЖНО: Разрешаем ВСЕ origin для разработки
+
 app.use(cors());
+app.use(express.static('public'));
 
 const API_KEY = '0536b8f393d2454cba89a5df325d263f';
 const API_BASE = 'https://api.football-data.org/v4';
@@ -43,7 +44,7 @@ app.get('/api/news', (req, res) => {
 app.listen(PORT, '0.0.0.0', () => {
     console.log(`=========================================`);
     console.log(`✅ BACKEND ЗАПУЩЕН НА ПОРТУ ${PORT}`);
-    console.log(`��� CORS: РАЗРЕШЕНЫ ВСЕ ORIGIN`);
-    console.log(`��� API: http://localhost:${PORT}`);
+    console.log(`��� CORS: РАЗРЕШЕНЫ ВСЕ ORIGIN`);
+    console.log(`��� API: http://localhost:${PORT}`);
     console.log(`=========================================`);
 });

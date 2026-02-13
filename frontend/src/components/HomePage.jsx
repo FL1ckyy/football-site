@@ -6,17 +6,17 @@ function HomePage() {
   const nextYear = 2026;
   
   const featuredLeagues = [
-    { id: 'PL', name: 'Premier League', country: 'Англия', matches: 380, teams: 20 },
-    { id: 'PD', name: 'La Liga', country: 'Испания', matches: 380, teams: 20 },
-    { id: 'SA', name: 'Serie A', country: 'Италия', matches: 380, teams: 20 },
-    { id: 'BL1', name: 'Bundesliga', country: 'Германия', matches: 306, teams: 18 },
+    { id: 'PL', name: 'Premier League', country: 'Англия', matches: 38, teams: 20 },
+    { id: 'PD', name: 'La Liga', country: 'Испания', matches: 38, teams: 20 },
+    { id: 'SA', name: 'Serie A', country: 'Италия', matches: 38, teams: 20 },
+    { id: 'BL1', name: 'Bundesliga', country: 'Германия', matches: 36, teams: 18 },
   ];
   
   const topScorers = [
-    { name: 'Эрлинг Холанд', team: 'Манчестер Сити', goals: 24, assists: 8 },
-    { name: 'Килиан Мбаппе', team: 'Реал Мадрид', goals: 22, assists: 10 },
-    { name: 'Винисиус Жуниор', team: 'Реал Мадрид', goals: 19, assists: 12 },
     { name: 'Хари Кейн', team: 'Бавария', goals: 18, assists: 9 },
+    { name: 'Майкл Олисе', team: 'Бавария', goals: 22, assists: 6 },
+    { name: 'Эрлинг Холанд', team: 'Манчестер Сити', goals: 22, assists: 6 },
+    { name: 'Килиан Мбаппе', team: 'Реал Мадрид', goals: 23, assists: 4 },
   ];
 
   return (
@@ -25,7 +25,7 @@ function HomePage() {
       <section className="hero-section">
         <div className="hero-content">
           <h1 className="hero-title">
-            Добро пожаловать на футбольный портал 
+            Добро пожаловать на лучший футбольный портал
             <span className="season-highlight"> {currentYear}/{nextYear.toString().slice(-2)}</span>
           </h1>
           <p className="hero-subtitle">
